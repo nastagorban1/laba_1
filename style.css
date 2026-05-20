@@ -1,0 +1,97 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f0c4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.app-container {
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+}
+
+
+
+button {
+    background-color: #46e1f9;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 17px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(52, 152, 219, 0.2);
+    transition: all 0.3s ease;
+}
+.loader-text {
+    font-size: 16px;
+    font-weight: bold;
+    color: #3498db;
+    letter-spacing: 1px;
+}
+
+
+.d-none {
+    display: none !important;
+}
+
+
+
+
+@keyframes rotation {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.error-msg {
+    color: #e74c3c;
+    font-weight: bold;
+    background-color: #fadbd8;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #f5b7b1;
+}
+
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+
+.user-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    border: 2px solid #44d3ef;
+    transition: transform 0.2s ease;
+}
+
+
+
+.user-card h3 {
+    margin: 0 0 10px 0;
+    color: #051619;
+    font-size: 18px;
+}
+
+.user-card p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.user-card p strong {
+    color: #21beca;
+}
